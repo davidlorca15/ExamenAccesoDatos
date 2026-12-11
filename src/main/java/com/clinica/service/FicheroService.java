@@ -1,4 +1,4 @@
-package org.clinica.service;
+package com.clinica.service;
 
 public class FicheroService {
 }
